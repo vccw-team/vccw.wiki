@@ -14,3 +14,7 @@
     * Iemoto - _s based WordPress Theme Template
     * Hatamoto - WordPress plugin template
 * Wordmove
+
+# Contribute
+
+* Automated Testing
