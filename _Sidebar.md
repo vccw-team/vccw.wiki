@@ -1,6 +1,6 @@
 # Guide
 
-* Getting started
+* [Getting started](Getting-Started)
 * Configuration
 * Pre/Post provision script
 
