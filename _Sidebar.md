@@ -15,6 +15,11 @@
     * Hatamoto - WordPress plugin template
 * Wordmove
 
-# Contribute
+# Development
 
 * Automated Testing
+* Developing Vagrant Box
+
+# License
+
+* License
