@@ -8,4 +8,4 @@
 1. Run `vagrant up`
 1. Visit [http://192.168.33.10/](http://192.168.33.10/) or [http://wordpress.local/](http://wordpress.local/).
 
-* You can log in to the WordPress admin panel at [http://192.168.33.10/wp-admin/](http://192.168.33.10/wp-admin/) or [http://wordpress.local/wp-admin/](http://wordpress.local/wp-admin/) with the username `admin` and the password `admin`.
+You can log in to the WordPress admin panel at [http://192.168.33.10/wp-admin/](http://192.168.33.10/wp-admin/) or [http://wordpress.local/wp-admin/](http://wordpress.local/wp-admin/) with the username `admin` and the password `admin`.
