@@ -4,7 +4,7 @@ You can customize those variables at `site.yml`.
 
 ## Place the configuration file.
 
-Place the `site.yml` into the same directory with Vagrantfile or copy `provision/default.yml` like following command.
+Place the `site.yml` into the same directory with Vagrantfile, or copy `provision/default.yml` like following command.
 
 ```
 $ cp provision/default.yml site.yml
