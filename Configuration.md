@@ -2,7 +2,7 @@ VCCW includes some customizable variables.
 
 You can customize those variables at `site.yml`.
 
-## Place the site.yml.
+## Place the `site.yml`.
 
 Place the `site.yml` into the same directory with Vagrantfile or copy `provision/default.yml` like following command.
 
@@ -10,7 +10,7 @@ Place the `site.yml` into the same directory with Vagrantfile or copy `provision
 $ cp provision/default.yml site.yml
 ```
 
-## Put the variables in the site.yml
+## Put the variables in the `site.yml`.
 
 Default value is [here](https://github.com/vccw-team/vccw/blob/master/provision/default.yml).
 
@@ -25,6 +25,6 @@ theme: http://example.com/path/to/theme.zip
 
 You can put just difference in the `site.yml`.
 
-## Run `vagrant up`
+## Run `vagrant up`.
 
 Finally just run `vagrant up`.
