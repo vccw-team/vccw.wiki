@@ -1,7 +1,7 @@
 # Guide
 
 * [Getting started](Getting-Started)
-* Configuration
+* [Configuration](Configuration)
 * Pre/Post provision script
 
 # Reference
