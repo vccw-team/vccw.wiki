@@ -2,7 +2,7 @@
 
 * [Getting started](Getting-Started)
 * [Configuration](Configuration)
-* [provision-post/pre.sh](provision-script)
+* [Running a shell script when provisioning](provision-script)
 
 # Reference
 
